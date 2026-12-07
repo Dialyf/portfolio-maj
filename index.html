@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio de Dialy Fanasina Ranarison Andrianirina - Stagiaire Réseaux & Systèmes Informatiques">
+  <meta name="author" content="Dialy Fanasina">
+  <title>Dialy Fanasina | Réseaux & Systèmes Informatiques</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">
+</head>
+<body>
+  <!-- Theme preference modal (shown on first visit) -->
+  <div id="theme-modal" class="theme-modal hidden">
+    <div class="theme-modal-content">
+      <h2>Choisissez votre thème</h2>
+      <p>Vous pourrez le changer à tout moment</p>
+      <div class="theme-options">
+        <button class="theme-option" data-theme="dark">
+          <i class="fas fa-moon"></i>
+          <span>Sombre</span>
+        </button>
+        <button class="theme-option" data-theme="light">
+          <i class="fas fa-sun"></i>
+          <span>Clair</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#accueil" class="nav-logo">
+        <span class="logo-accent">D</span>ialy <span class="logo-accent">F</span>anasina
+      </a>
+      
+      <ul class="nav-menu" id="nav-menu">
+        <li class="nav-item"><a href="#accueil" class="nav-link active">Accueil</a></li>
+        <li class="nav-item"><a href="#apropos" class="nav-link">À propos</a></li>
+        <li class="nav-item"><a href="#competences" class="nav-link">Compétences</a></li>
+        <li class="nav-item"><a href="#projets" class="nav-link">Projets</a></li>
+        <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Changer de thème">
+          <i class="fas fa-moon" id="theme-icon"></i>
+        </button>
+        <a href="assets/CV_Dialy_Fanasina.pdf" download class="btn btn-outline btn-sm nav-cv">
+          <i class="fas fa-download"></i> CV
+        </a>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="accueil">
+      <div class="hero-bg"></div>
+      <div class="container hero-container">
+        <div class="hero-content">
+          <p class="hero-subtitle">Bonjour, je suis</p>
+          <h1 class="hero-title">Dialy Fanasina</h1>
+          <h2 class="hero-role">
+            <span class="typed-text">Stagiaire Réseaux & Systèmes</span>
+          </h2>
+          <p class="hero-description">
+            Passionné par les infrastructures réseau et le support informatique. 
+            Je combine compétences techniques en réseaux, systèmes et développement 
+            pour construire des solutions fiables et performantes.
+          </p>
+          
+          <div class="hero-social">
+            <a href="https://www.linkedin.com/in/dialyfanasina/" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="https://github.com/Dialyf" target="_blank" rel="noopener" aria-label="GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="https://www.facebook.com/profile.php?id=61553653174476" target="_blank" rel="noopener" aria-label="Facebook">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="mailto:dialyranarison@gmail.com" aria-label="Email">
+              <i class="fas fa-envelope"></i>
+            </a>
+          </div>
+
+          <div class="hero-buttons">
+            <a href="#contact" class="btn btn-primary">
+              <i class="fas fa-paper-plane"></i> Me contacter
+            </a>
+            <a href="assets/CV_Dialy_Fanasina.pdf" download class="btn btn-outline">
+              <i class="fas fa-download"></i> Télécharger mon CV
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <div class="image-wrapper">
+            <img src="assets/images/profile.png" alt="Dialy Fanasina" class="profile-img">
+            <div class="image-ring"></div>
+            <div class="image-ring ring-2"></div>
+          </div>
+          <div class="hero-badge">
+            <i class="fas fa-network-wired"></i>
+            <span>Réseaux & IT</span>
+          </div>
+        </div>
+      </div>
+      
+      <a href="#apropos" class="scroll-down" aria-label="Défiler vers le bas">
+        <i class="fas fa-chevron-down"></i>
+      </a>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="apropos">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Qui suis-je ?</span>
+          <h2 class="section-title">À propos de moi</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              Titulaire d'une <strong>Licence en Technologies des Réseaux Informatiques</strong> 
+              à l'École Supérieure Polytechnique d'Antananarivo (ESPA), je suis passionné 
+              par les infrastructures réseau, la haute disponibilité et le support informatique.
+            </p>
+            <p>
+              Rigoureux, autonome et curieux, j'ai acquis une expérience concrète lors d'un stage 
+              chez <strong>Atelier Luban Madagascar</strong> où j'ai déployé et optimisé une 
+              infrastructure réseau locale. J'ai également mené des projets académiques avancés 
+              (HAProxy, Keepalived, équipements Huawei) et des développements web & data.
+            </p>
+            <p>
+              Je recherche un stage pour mettre mes compétences au service d'une équipe, 
+              contribuer au support utilisateurs et à la maintenance du parc informatique.
+            </p>
+
+            <div class="about-info">
+              <div class="info-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <div>
+                  <span class="info-label">Localisation</span>
+                  <span class="info-value">Antananarivo, Madagascar</span>
+                </div>
+              </div>
+              <div class="info-item">
+                <i class="fas fa-graduation-cap"></i>
+                <div>
+                  <span class="info-label">Formation</span>
+                  <span class="info-value">Licence Réseaux (ESPA)</span>
+                </div>
+              </div>
+              <div class="info-item">
+                <i class="fas fa-envelope"></i>
+                <div>
+                  <span class="info-label">Email</span>
+                  <span class="info-value">dialyranarison@gmail.com</span>
+                </div>
+              </div>
+              <div class="info-item">
+                <i class="fas fa-phone"></i>
+                <div>
+                  <span class="info-label">Téléphone</span>
+                  <span class="info-value">+261 32 22 523 00</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-cards">
+            <div class="stat-card">
+              <div class="stat-icon"><i class="fas fa-server"></i></div>
+              <h3>Réseaux</h3>
+              <p>TCP/IP, VLAN, OSPF, ACL, HAProxy, Keepalived, Huawei & Cisco</p>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon"><i class="fas fa-laptop-code"></i></div>
+              <h3>Systèmes</h3>
+              <p>Linux/Ubuntu, Windows, Docker, VirtualBox, diagnostic & support</p>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon"><i class="fas fa-code"></i></div>
+              <h3>Développement</h3>
+              <p>Python, PHP/MySQL, HTML/CSS/JS, Flutter — projets web & data</p>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon"><i class="fas fa-certificate"></i></div>
+              <h3>Certifications</h3>
+              <p>HCIA Datacom (en cours), HTML5/CSS3, Maintenance informatique</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills" id="competences">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Expertise</span>
+          <h2 class="section-title">Compétences techniques</h2>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Réseaux -->
+          <div class="skill-category">
+            <div class="skill-header">
+              <i class="fas fa-network-wired"></i>
+              <h3>Réseaux & Infrastructure</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">TCP/IP</span>
+              <span class="skill-tag">Modèle OSI</span>
+              <span class="skill-tag">VLAN</span>
+              <span class="skill-tag">Routage IP</span>
+              <span class="skill-tag">OSPF</span>
+              <span class="skill-tag">ACL</span>
+              <span class="skill-tag">HAProxy</span>
+              <span class="skill-tag">Keepalived</span>
+              <span class="skill-tag">Huawei</span>
+              <span class="skill-tag">Cisco</span>
+              <span class="skill-tag">Diagnostic réseau</span>
+              <span class="skill-tag">Wireshark</span>
+            </div>
+          </div>
+
+          <!-- Systèmes -->
+          <div class="skill-category">
+            <div class="skill-header">
+              <i class="fas fa-desktop"></i>
+              <h3>Systèmes & Support</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Linux / Ubuntu</span>
+              <span class="skill-tag">Windows</span>
+              <span class="skill-tag">Docker</span>
+              <span class="skill-tag">VirtualBox</span>
+              <span class="skill-tag">Support utilisateurs</span>
+              <span class="skill-tag">Maintenance PC</span>
+              <span class="skill-tag">FileZilla Server</span>
+            </div>
+          </div>
+
+          <!-- Développement -->
+          <div class="skill-category">
+            <div class="skill-header">
+              <i class="fas fa-code"></i>
+              <h3>Développement</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">PHP / MySQL</span>
+              <span class="skill-tag">HTML5 / CSS3</span>
+              <span class="skill-tag">JavaScript</span>
+              <span class="skill-tag">Flutter / Dart</span>
+              <span class="skill-tag">Git / GitHub</span>
+              <span class="skill-tag">VS Code</span>
+            </div>
+          </div>
+
+          <!-- Outils -->
+          <div class="skill-category">
+            <div class="skill-header">
+              <i class="fas fa-tools"></i>
+              <h3>Outils & Simulation</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Cisco Packet Tracer</span>
+              <span class="skill-tag">Huawei eNSP</span>
+              <span class="skill-tag">Microsoft Office</span>
+              <span class="skill-tag">Wireshark</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Languages -->
+        <div class="languages">
+          <h3 class="languages-title">Langues</h3>
+          <div class="language-list">
+            <div class="language-item">
+              <span class="lang-name">Malagasy</span>
+              <div class="lang-bar"><div class="lang-fill" style="width: 100%"></div></div>
+              <span class="lang-level">Maternelle</span>
+            </div>
+            <div class="language-item">
+              <span class="lang-name">Français</span>
+              <div class="lang-bar"><div class="lang-fill" style="width: 75%"></div></div>
+              <span class="lang-level">Intermédiaire</span>
+            </div>
+            <div class="language-item">
+              <span class="lang-name">Anglais</span>
+              <div class="lang-bar"><div class="lang-fill" style="width: 60%"></div></div>
+              <span class="lang-level">Technique</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects / Experience Section -->
+    <section class="section projects" id="projets">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Réalisations</span>
+          <h2 class="section-title">Expériences & Projets</h2>
+        </div>
+
+        <div class="timeline">
+          <!-- Experience 1 -->
+          <div class="timeline-item">
+            <div class="timeline-marker">
+              <i class="fas fa-briefcase"></i>
+            </div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3>Déploiement et optimisation d'une infrastructure réseau locale</h3>
+                <span class="timeline-badge">Stage</span>
+              </div>
+              <div class="timeline-meta">
+                <span><i class="fas fa-building"></i> Atelier Luban Madagascar</span>
+                <span><i class="fas fa-calendar"></i> 2026</span>
+              </div>
+              <ul class="timeline-list">
+                <li>Vérification et tests de connectivité des prises réseau</li>
+                <li>Réorganisation du câblage et du rack réseau</li>
+                <li>Remplacement et étiquetage des câbles et ports réseau</li>
+                <li>Mise en place d'un service FileZilla Server sur un poste Windows</li>
+              </ul>
+              <div class="timeline-tags">
+                <span>Câblage</span>
+                <span>Infrastructure</span>
+                <span>FileZilla</span>
+                <span>Windows</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="timeline-item">
+            <div class="timeline-marker">
+              <i class="fas fa-project-diagram"></i>
+            </div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3>Architecture de haute disponibilité réseau</h3>
+                <span class="timeline-badge academic">Projet académique</span>
+              </div>
+              <div class="timeline-meta">
+                <span><i class="fas fa-university"></i> ESPA</span>
+                <span><i class="fas fa-calendar"></i> Projet académique</span>
+              </div>
+              <ul class="timeline-list">
+                <li>Conception d'une architecture de haute disponibilité</li>
+                <li>Mise en œuvre du basculement entre serveurs (failover)</li>
+                <li>Configuration d'une adresse IP virtuelle pour la continuité de service</li>
+                <li>Tests de disponibilité et mesure du temps de basculement</li>
+              </ul>
+              <div class="timeline-tags">
+                <span>HAProxy</span>
+                <span>Keepalived</span>
+                <span>Haute disponibilité</span>
+                <span>Load Balancing</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="timeline-item">
+            <div class="timeline-marker">
+              <i class="fas fa-cogs"></i>
+            </div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3>Configuration d'équipements réseau Huawei</h3>
+                <span class="timeline-badge academic">Travaux pratiques</span>
+              </div>
+              <div class="timeline-meta">
+                <span><i class="fas fa-university"></i> ESPA</span>
+              </div>
+              <ul class="timeline-list">
+                <li>Configuration de routeurs et switches Huawei</li>
+                <li>Configuration des interfaces et du routage</li>
+                <li>Manipulation d'équipements réseau physiques</li>
+              </ul>
+              <div class="timeline-tags">
+                <span>Huawei</span>
+                <span>Routage</span>
+                <span>Switching</span>
+                <span>eNSP</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 4 -->
+          <div class="timeline-item">
+            <div class="timeline-marker">
+              <i class="fas fa-laptop-code"></i>
+            </div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3>Développement web & Big Data / Machine Learning</h3>
+                <span class="timeline-badge academic">Projets académiques</span>
+              </div>
+              <div class="timeline-meta">
+                <span><i class="fas fa-university"></i> ESPA</span>
+              </div>
+              <ul class="timeline-list">
+                <li>Systèmes de gestion de stock et de bibliothèque</li>
+                <li>Site web d'une association environnementale</li>
+                <li>Analyse du secteur énergétique à Madagascar</li>
+                <li>Modèle de prédiction de la réussite des étudiants</li>
+              </ul>
+              <div class="timeline-tags">
+                <span>PHP / MySQL</span>
+                <span>Python</span>
+                <span>HTML / CSS / JS</span>
+                <span>Machine Learning</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Restons en contact</span>
+          <h2 class="section-title">Me contacter</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <p class="contact-intro">
+              Intéressé par mon profil pour un stage ou une collaboration ? 
+              N'hésitez pas à me contacter. Je suis disponible et motivé !
+            </p>
+
+            <div class="contact-cards">
+              <a href="mailto:dialyranarison@gmail.com" class="contact-card">
+                <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                <div>
+                  <h4>Email</h4>
+                  <p>dialyranarison@gmail.com</p>
+                </div>
+              </a>
+              <a href="tel:+261322252300" class="contact-card">
+                <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                <div>
+                  <h4>Téléphone</h4>
+                  <p>+261 32 22 523 00</p>
+                </div>
+              </a>
+              <div class="contact-card">
+                <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                <div>
+                  <h4>Localisation</h4>
+                  <p>Antananarivo, Madagascar</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-social">
+              <a href="https://www.linkedin.com/in/dialyfanasina/" target="_blank" rel="noopener" class="social-btn linkedin">
+                <i class="fab fa-linkedin-in"></i> LinkedIn
+              </a>
+              <a href="https://github.com/Dialyf" target="_blank" rel="noopener" class="social-btn github">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contact-form" action="https://formspree.io/f/xyejzeae" method="POST">
+            <input type="hidden" name="_subject" value="Nouveau message depuis le portfolio">
+            <input type="text" name="_gotcha" style="display:none">
+
+            <div class="form-group">
+              <label for="name">Nom complet</label>
+              <input type="text" id="name" name="name" required placeholder="Votre nom">
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required placeholder="votre.email@exemple.com">
+            </div>
+            <div class="form-group">
+              <label for="subject">Sujet</label>
+              <input type="text" id="subject" name="subject" required placeholder="Sujet du message">
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required placeholder="Votre message..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+              <i class="fas fa-paper-plane"></i>
+              <span id="btn-text">Envoyer le message</span>
+            </button>
+
+            <div id="form-status" class="form-status" aria-live="polite"></div>
+            <p class="form-note">Ou écris-moi directement à <a href="mailto:dialyranarison@gmail.com">dialyranarison@gmail.com</a></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <a href="#accueil" class="nav-logo">
+          <span class="logo-accent">D</span>ialy <span class="logo-accent">F</span>anasina
+        </a>
+        <p>Stagiaire Réseaux & Systèmes Informatiques</p>
+      </div>
+      <div class="footer-links">
+        <a href="#accueil">Accueil</a>
+        <a href="#apropos">À propos</a>
+        <a href="#competences">Compétences</a>
+        <a href="#projets">Projets</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-copy">
+        <p>&copy; 2026 Dialy Fanasina. Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="back-to-top" aria-label="Retour en haut">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
